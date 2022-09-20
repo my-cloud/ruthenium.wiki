@@ -5,11 +5,13 @@
   * Install [docker](https://www.docker.com/)
 * Open your DNS port 8106
 * To be able to validate blocks, you need be registered in the [Proof of Humanity](https://app.proofofhumanity.id/) registry with an Ethereum wallet address for which you are the owner of `<your private key>`
+
 ## Installation
 * Using sources (option A)
   * Clone the project: `git clone https://github.com/my-cloud/ruthenium.git`
 * Using docker image (option B)
   * Pull the image: `sudo docker pull ghcr.io/my-cloud/ruthenium:main`
+
 ## Launch
 * Using sources (option A)
   * At root level (ruthenium folder), run the node:
