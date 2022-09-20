@@ -1,3 +1,6 @@
+# Git
+[commit message format](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)
+
 # GitHub
 Before contributing:
 1. Create an issue
