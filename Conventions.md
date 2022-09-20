@@ -5,3 +5,6 @@ Before contributing:
 1. Create a pull request 
 
 # Code
+
+# Versioning
+https://semver.org/
