@@ -1,1 +1,0 @@
-This is a blockchain motivating to not capitalize tokens.
