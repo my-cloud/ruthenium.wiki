@@ -1,5 +1,6 @@
 # Git
-[commit message format](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)
+[Angular commit message format](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)  
+[Angular commit message convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)
 
 # GitHub
 Before contributing:
