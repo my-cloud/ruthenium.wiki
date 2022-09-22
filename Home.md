@@ -5,7 +5,8 @@ The associated token is called Ruthenium (106).
 Rutheniums can be split into smaller units to facilitate smaller transactions.  
 A particule is the smallest denomination of Ruthenium, equivalent to 100 millionth of a Ruthenium.
 # Validation
-
+Each validator must be registered in the [Proof of Humanity](https://app.proofofhumanity.id/) registry with the same Ethereum wallet address used by its validator node.  
+The validation occurs each minute. The validator node selected to validate a new block is the one which have not been selected for the longest time.
 # Decay
 To motivate people to not capitalize tokens and to prefer spending the tokens they earn, the amount of each wallet is constantly decreasing. As the ruthenium isotope having 106 nucelons ([106Ru](https://en.wikipedia.org/wiki/Isotopes_of_ruthenium)), with a [half-life](https://en.wikipedia.org/wiki/Half-life) of 373.59 days, the wallet amount will be halved after around one year.
 # Incentivity
