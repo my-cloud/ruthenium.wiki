@@ -18,4 +18,4 @@ Combining the decay with the reward, any validator wallet amount will tend to 10
 * A validator holding more than 100 000 Rutheniums will see its wallet amount decrease over time
 * A validator holding less than 100 000 Rutheniums will see its wallet amount increase over time
 
-![image](https://user-images.githubusercontent.com/25606221/191790909-9ca35f73-b4f4-46f9-952a-0b089faff365.png)
+![image](https://user-images.githubusercontent.com/25606221/191829598-96326ae0-413f-4f61-98bd-e1b7ff450316.png)
