@@ -1,7 +1,7 @@
 Ruthenium is a blockchain motivating to not capitalize tokens.
 ***
 # Token
-The associated token is also called Ruthenium (106).
+The associated token is called Ruthenium (106) as well.
 Rutheniums can be split into smaller units to facilitate smaller transactions.  
 A particule is the smallest denomination of Ruthenium, equivalent to 100 millionth of a Ruthenium.
 # Validation
