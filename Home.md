@@ -1,3 +1,4 @@
+***
 Ruthenium is a blockchain motivating to not capitalize tokens.
 ***
 # Token
