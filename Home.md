@@ -13,7 +13,7 @@ To motivate people to not capitalize tokens and to prefer spending the tokens th
 # Incentivity
 To incentive people to use the blockchain, there is a way to get a kind of basic income. To get to this income, people simply need to run a validator node linked to their wallet address.  
 The income comes from the rewards a validator might earn for each block he validates. The reward amount can be up to 0.0282 Ruthenium per minute, leading to 1,217 Rutheniums per month.  
-Here is the reward amount calculation formula, with A, the validator wallet amount:
+Here is the reward amount calculation formula for 1 minute, with A, the validator wallet amount:
 $reward=A^{0.54692829}$
 # Ceiling
 Combining the decay with the reward, any validator wallet amount will tend to 100 000 Rutheniums.
