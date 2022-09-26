@@ -8,7 +8,7 @@ A particule is the smallest denomination of Ruthenium, equivalent to 100 million
 # Validation
 Each validator must be registered in the [Proof of Humanity](https://app.proofofhumanity.id/) registry with the same Ethereum wallet address used by its validator node.  
 The validation occurs each minute. The validator node selected to validate a new block is the one which have not been selected for the longest time.
-# Decay
+# Disintegration
 To motivate people to not capitalize tokens and to prefer spending the tokens they earn, the amount of each wallet is constantly decreasing. As the ruthenium isotope has 106 nucelons ([106Ru](https://en.wikipedia.org/wiki/Isotopes_of_ruthenium)), with a [half-life](https://en.wikipedia.org/wiki/Half-life) of 373.59 days, the wallet amount will be halved after around one year.
 # Incentivity
 To incentivate people to use the blockchain, there is a way to get a kind of basic income. To get to this income, people simply need to run a validator node linked to their wallet address.  
