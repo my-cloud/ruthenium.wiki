@@ -11,7 +11,7 @@ The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, alth
 * Node selection is based on Proof of Humanity
 
 ## 1. Transactions
-The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain :
+The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain:
 * The wallet recipient’s address
 * The wallet sender’s address
 * The sender’s public key
