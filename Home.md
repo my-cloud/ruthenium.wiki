@@ -19,7 +19,7 @@ $$
 reward=A^{0.54692829}
 $$
 # Ceiling
-Combining the decay with the reward, any validator wallet amount will tend to 100 000 Rutheniums.
+Combining the disintegration with the reward, any validator wallet amount will tend to 100 000 Rutheniums.
 * A validator holding more than 100 000 Rutheniums will see its wallet amount decrease over time
 * A validator holding less than 100 000 Rutheniums will see its wallet amount increase over time
 
