@@ -39,7 +39,7 @@ In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protoco
 5. Check that the total transactions amount to and from a wallet address is less than the wallet.
 6. Check that the reward recipient’s Proof of Humanity is valid for the last block.
 
-Proof of Humanity is a concept concretized by Santi Siri (https://app.proofofhumanity.id/). It ensures that one real human has got only one wallet address. Using this principle, Ruthenium allows only one node per real human.
+Proof of Humanity is a concept concretized by Santi Siri (https://app.proofofhumanity.id/). It ensures that one real human owns only one wallet address. Using this principle, Ruthenium allows only one node per real human.
 
 ## 4. Rewards
 Each time a validator node creates a new block, it deserves a reward. If its block is not selected by the other nodes to be in the blockchain, this reward, decreased according to the Ruthenium half-life, will be added to the reward of the next created block. For one minute, the reward calculus formula is as follows:
