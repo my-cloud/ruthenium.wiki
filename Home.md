@@ -1,5 +1,7 @@
 ***
 Ruthenium is a blockchain motivating to not capitalize tokens.
+
+This wiki home page describe synthetize its main principles. For further details, please read the [whitepaper](/my-cloud/ruthenium/wiki/Whitepaper)
 ***
 # Token
 The associated token is called Ruthenium (106) as well.
@@ -11,16 +13,5 @@ The validation occurs each minute. The validator node selected to validate a new
 # Disintegration
 To motivate people to not capitalize tokens and to prefer spending the tokens they earn, the amount of each wallet is constantly decreasing. Like the $^{106}Ru$ [radioelement](https://en.wikipedia.org/wiki/Isotopes_of_ruthenium) that have a [half-life](https://en.wikipedia.org/wiki/Half-life) of 373.59 days, the wallet amount will be halved after around one year.
 # Incentivity
-To incentive people to use the blockchain, there is a way to get a kind of basic income. To get to this income, people simply need to run a validator node linked to their wallet address.  
+To incentive people to use the blockchain, there is a way to get a kind of basic income. To get to this income, people simply need to run a validator node.  
 The income comes from the rewards a validator might earn for each block he validates. The reward amount can be up to 0.0282 Ruthenium per minute, leading to 1,217 Rutheniums per month.  
-Here is the reward amount calculation formula for 1 minute, with A, the validator wallet amount:
-
-$$
-reward=A^{0.54692829}
-$$
-# Ceiling
-Combining the disintegration with the rewards, any validator wallet amount will tend to 100,000 Rutheniums.
-* A validator holding more than 100,000 Rutheniums will see its wallet amount decrease over time
-* A validator holding less than 100,000 Rutheniums will see its wallet amount increase over time
-
-![image](https://user-images.githubusercontent.com/25606221/191955075-20ab5a20-e8e5-48c4-9d30-e711ef3d7f8e.png)
