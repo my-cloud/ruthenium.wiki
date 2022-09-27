@@ -50,7 +50,7 @@ $$
 reward=A^{0.54692829}
 $$
 
-![image](https://user-images.githubusercontent.com/25606221/192496719-3388e66f-f470-484f-a398-105e47c02f63.png)
+![image](https://user-images.githubusercontent.com/25606221/192520301-c85847c6-2132-415b-99b4-182514e1c4be.png)
 
 ## 5. Disintegration
 The ruthenium 106 ($^{106}Ru$) radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain transactions. The following formula is applied before each transaction and after the last one, to obtain the disintegrated wallet amount:
