@@ -1,0 +1,93 @@
+***
+**Preamble:** A fair currency would allow the poorest to be favored over the wealthiest. It could intrinsically provide a universal income for small wallets. Conversely, it could, intrinsically as well, apply fees proportional to the capital, which would make it possible to significantly reduce transaction costs. In this way, users of this cryptocurrency would form a community dissociated from speculators, who will not be interested in using it. This currency would no longer be subject to price fluctuations detrimental to small portfolios.
+***
+# Introduction
+With the rise of cryptocurrencies, many protocols present innovative ideas based on blockchain, such as smart contracts and NTFs. Despite all the advantages these solutions offer, the public is still skeptical about the value and legitimacy of cryptocurrencies and blockchain. A lot of politicians, financial regulators and others see these technologies solely as an industry of gambling and speculation. This vision is because a large proportion of cryptocurrency holders use them for speculative purposes. Unfortunately, this overshadows the primary motivation that inspired the initiators of the blockchain, at a time when it did not yet seem possible to get rich thanks to this technology. It should be remembered that the original purpose of Bitcoin was to protect its holders from the risks of a centralized monetary system. Based on a decentralized system, Bitcoin and most cryptocurrencies meet this need; there is no authority having any power over price, liquidity, and transaction validation for most cryptocurrencies which, in a way, creates a separation of power between money and the state. On the other hand, most cryptocurrencies are deflationary; if we look at the long term, the value of the tokens of the main cryptocurrencies has never fallen below its initial price. On the other hand, there is price volatility that has no equivalent among non-digital assets. This volatility is mainly due to excessive speculation around the price of crypto assets. This is proof that, although we can talk about the separation of power between money and the state, there is no separation of power between money and finance. The only way to do this is to suppress incentives for traders who use a currency as a financial asset.
+
+# Ruthenium : Anticapitalistic electronic cash system
+The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, although it does have some differences. The main differences are: 
+* Wallet amount decreases over time
+* Validators rewards depend on their wallet amount
+* Node selection is based on Proof of Humanity
+
+## 1. Transactions
+The term "transaction" is used in Ethereum to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain :
+* The wallet recipient’s address
+* The wallet sender’s address
+* The sender’s public key
+* The signature
+* The amount
+
+The sender’s public key is needed to verify the transaction signature when validating a new block.
+
+## 2. Network
+The steps to run the network are as follows:
+1. New transactions are broadcast to all nodes.
+2. Every minute, each node collects new transactions into a block.
+3. Every 10 seconds, each node validates the new block of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
+4. Nodes accept the block only if all transactions in it are valid and not already spent.
+5. Nodes express their acceptance of the block creating the next block in the chain, using the hash of the accepted block as the previous hash.
+
+Nodes favor the longest chains and select the one created by the oldest validator.
+ 
+## 3. Validation
+In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the Proof of Humanity, which ensures that a real human is running only one node. Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
+1. Check if the previous block referenced by the block exists and is valid.
+2. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
+3. Check that there is one or only one reward per block.
+4. Check that the reward amount is valid.
+5. Check that the total transactions amount to and from a wallet address is less than the wallet.
+6. Check that the reward recipient’s Proof of Humanity is valid for the last block.
+
+Proof of Humanity is a concept concretized by Santi Siri (https://app.proofofhumanity.id/). It ensures that one real human has got only one wallet address. Using this principle, Ruthenium allows only one node per real human.
+
+## 4. Rewards
+Each time a validator node creates a new block, it deserves a reward. If its block is not selected by the other nodes to be in the blockchain, this reward, decreased according to the Ruthenium half-life, will be added to the reward of the next created block. For one minute, the reward calculus formula is as follows:
+
+${A}$: the validator wallet amount
+
+$$
+reward=A^{0.54692829}
+$$
+
+![image](https://user-images.githubusercontent.com/25606221/192496719-3388e66f-f470-484f-a398-105e47c02f63.png)
+
+## 5. Disintegration
+The ruthenium 106 ($^{106}Ru$) radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain transactions. The following formula is applied before each transaction and after the last one, to obtain the disintegrated wallet amount:
+
+${λ}$: the decay constant  
+${t_{1/2}}$: the $^{106}Ru$ half-life  
+${lastTimestamp}$: the block timestamp of the previous transaction  
+${newTimestamp}$: the block timestamp of the new transaction  
+${elapsedTime}$: le time since the last transaction  
+${A}$: the wallet amount before disintegration  
+${newA}$: the wallet amount after disintegration  
+
+$$
+λ=log⁡(2)/t_{1/2} 
+$$
+
+$$
+elapsedTime=newTimestamp–lastTimestamp 
+$$
+
+$$
+newA=A^{λ*elapsedTime} 
+$$
+
+Combining the disintegration with the rewards, any validator wallet amount tends to 100,000 Rutheniums:
+* A validator holding more than 100,000 Rutheniums will see its wallet amount decrease over time.
+* A validator holding less than 100,000 Rutheniums will see its wallet amount increase over time.
+
+![image](https://user-images.githubusercontent.com/25606221/192496633-f8d940ef-f8ce-4717-91e9-027ca6383ff9.png)
+
+## 6. Scalability
+*To be described*
+## 7. Deflation
+*To be described*
+
+
+# Conclusion
+The Ruthenium protocol is designed to remove any interest in speculating on the value of its token. It would be to make profits of more than 200% a year just to keep the initial amount, which seems unattainable and unnecessary; a speculator will privilege other assets. With this protocol, capitalization is also not profitable beyond 100,000 tokens. This cryptocurrency is destined to be used for fair trade and responds to the need for universal income increasingly demanded by the population. It is much more lucrative to benefit from the rewards by validating new blocks than by hoping to get dividends via any financial investment. Finally, since the selection of nodes is based on the Proof of Humanity and not on an energy-consuming algorithm, this protocol also addresses the environmental issue by proposing a sustainable monetary system.
+
+This concept will only come to life with the massive participation of contributors. Each connection of a new validator node to the network will strengthen its robustness. Each user who makes transactions through this protocol will give more credit to the project.
