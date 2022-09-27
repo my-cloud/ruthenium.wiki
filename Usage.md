@@ -1,9 +1,10 @@
+# Quick start
 ## Prerequisites
 * Using sources (option A)
   * Install [go](https://go.dev/dl/) version 1.17 or higher
 * Using docker image (option B)
   * Install [docker](https://www.docker.com/)
-* Open your DNS port 8106
+* Open the DNS port 8106 of the device on which the node will run
 * To be able to validate blocks, you need be registered in the [Proof of Humanity](https://app.proofofhumanity.id/) registry with an Ethereum wallet address for which you are the owner of `<your private key>`
 
 ## Installation
@@ -34,3 +35,27 @@
 * Using a web browser, go to:
   * http://localhost:8080
   * if not provided, the private key will be generated, then you need to securely store it.
+
+# Program inputs
+## Node
+```
+-mnemonic: The mnemonic (optional)
+-derivation-path: The derivation path (unused if the mnemonic is omitted, default: "m/44'/60'/0'/0/0")
+-password: The mnemonic password (unused if the mnemonic is omitted)
+-privateKey: The private key (will be generated if not provided)
+-port: TCP port number for blockchain server (default: 8106)
+-log-level: The log level (default: "info")
+```
+
+## UI
+```
+-mnemonic: The mnemonic (optional)
+-derivation-path: The derivation path (unused if the mnemonic is omitted, default: "m/44'/60'/0'/0/0")
+-password: The mnemonic password (unused if the mnemonic is omitted)
+-private-key: The private key (will be generated if not provided)
+-port: TCP port number for blockchain server (default: 8080)
+-host-ip: The node host IP address
+-host-port: The node host port (default: 8106)
+-templates-path: The UI templates path (default: "src/ui/templates")
+-log-level: The log level (default: "info")
+```
