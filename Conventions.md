@@ -1,29 +1,26 @@
-# Git
-[Angular commit message format](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)  
-[Angular commit message convention](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)
+# Contribution
+1. Create an issue if it doesn't exist
+1. Fork the project
+1. Checkout a new branch
+1. Commit your changes
+1. Push to the branch
+1. Open a pull request
 
-# GitHub
-Before contributing:
-1. Create an issue
-1. From the issue, create a branch
-1. Create a pull request 
+# Git
+The commit messages on the `dev` and `main` branches must follow the [Angular commit message format](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)
 
 # Code
+Trying to follow the [Golang clean code conventins](https://github.com/Pungyeon/clean-go-article).
 
 # Release
-## Process
 In [ruthenium settings](https://github.com/my-cloud/ruthenium/settings), `General` tab, `Pull Requests` section:
 * Uncheck `Allow squash merging`
 * Check `Allow rebase merging`
-
-![image](https://user-images.githubusercontent.com/25606221/191467392-4319ebb5-3af0-40b3-a1e1-785fc0b20753.png)
-* Create a branch from dev named with the next version number
+* Create a branch from dev named with the next version number check [how the release number will be generated](https://github.com/semantic-release/semantic-release/blob/master/docs/recipes/release-workflow/maintenance-releases.md#publishing-maintenance-releases)
 * Open a pull request from this branch to master
 * Merge
 * Check `Allow squash merging`
 * Unheck `Allow rebase merging`
-
-The tag and release are automatically created using [semantic-release](https://github.com/go-semantic-release/action)
-
-## Versioning
-https://semver.org/
+The tag and release are automatically created using [semantic-release](https://github.com/go-semantic-release/action).  
+The package is automatically pushed.  
+The versioning follows the [semantic versioning convention](https://semver.org/).
