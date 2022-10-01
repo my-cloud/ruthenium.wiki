@@ -1,7 +1,7 @@
 ***
 Ruthenium is a blockchain motivating to not capitalize tokens.
 
-This wiki home page describe synthetize its main principles. For further details, please read the [whitepaper](/my-cloud/ruthenium/wiki/Whitepaper)
+This wiki home page synthetize its main principles. For further details, please read the [whitepaper](/my-cloud/ruthenium/wiki/Whitepaper)
 ***
 # Token
 The associated token is called Ruthenium (106) as well.
