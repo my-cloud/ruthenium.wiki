@@ -79,7 +79,7 @@ The figure below presents the evolution of the income amount depending on the wa
 ![image](https://user-images.githubusercontent.com/25606221/195637687-f41f2ef2-7108-4d39-bbce-5343ada5a2ea.png)
 
 ## Disintegration
-The [ruthenium][3] 106 $(^{106}Ru)$ radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain [transactions](#transaction). The following formula is applied before each [transaction](#transaction) and after the last one, to obtain the disintegrated wallet amount:
+The [ruthenium][3] 106 $(^{106}Ru)$ [radioisotope][4] has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain [transactions](#transaction). The following formula is applied before each [transaction](#transaction) and after the last one, to obtain the disintegrated wallet amount:
 
 ${λ}$: the decay constant  
 ${t_{1/2}}$: the $^{106}Ru$ half-life  
@@ -123,4 +123,5 @@ This concept will only come to life with the massive participation of contributo
 
 [1]: https://app.proofofhumanity.id/ "Proof of Humanity website"
 [2]: https://www.linkedin.com/in/santisiri/ "Santiago Siri LinkedIn profile"
-[3]: https://fr.wikipedia.org/wiki/Ruth%C3%A9nium "Ruthenium wikipedia page"
+[3]: https://en.wikipedia.org/wiki/Ruthenium "Ruthenium wikipedia page"
+[4]: https://en.wikipedia.org/wiki/Isotopes_of_ruthenium "Isotopes of ruthenium wikipedia page"
