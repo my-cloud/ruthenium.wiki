@@ -23,10 +23,10 @@ The sender’s public key is needed to verify the transaction signature when val
 
 ## Network
 The steps to run the network are as follows:
-1. New transactions are broadcast to all nodes.
-1. Every minute, each node [collects new transactions into a block](#creation).
+1. New [transactions](#transaction) are broadcast to all nodes.
+1. Every minute, each node [collects new [transactions](#transaction) into a block](#creation).
 1. Every 10 seconds, each node [validates the new blocks](#validation) of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
-1. Nodes accept the block only if all transactions in it are valid and not already spent.
+1. Nodes accept the block only if all [transactions](#transaction) in it are valid and not already spent.
 1. Nodes express their acceptance of the block [creating the next block](#creation) in the chain, using the hash of the accepted block as the previous hash.
 
 Nodes favor the longest chains and select the one created by the oldest validator.
@@ -36,11 +36,11 @@ Nodes favor the longest chains and select the one created by the oldest validato
 In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Among these trusted nodes, the one which have not been selected for the longest time is selected to create the next block. Each block contains:
 * The creation timestamp.
 * The previous block hash.
-* The transactions.
+* The [transactions](#transaction).
 * The addresses registered in the [Proof of Humanity](#proof-of-humanity) at this block creation time.
 
 ### Reward
-Each time a validator node [creates a new block](#creation), it deserves a reward. The reward amount is equivalent to the addition of the fees of each transaction of the created block.
+Each time a validator node [creates a new block](#creation), it deserves a reward. The reward amount is equivalent to the addition of the fees of each [transaction](#transaction) of the created block.
 
 ### Validation
 Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
@@ -48,7 +48,7 @@ Each node checks the blockchain by checking all new blocks. A block whose refere
 1. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
 1. Check that there is one or only one [reward](#rewards) per block.
 1. Check that the [reward](#rewards) amount is valid.
-1. Check that the total transactions amount to and from a wallet address is less than the wallet amount.
+1. Check that the total [transactions](#transaction) amount to and from a wallet address is less than the wallet amount.
 1. Check that the [reward](#rewards) recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last block.
 
 ## Proof of Humanity
@@ -78,7 +78,7 @@ The figure below presents the evolution of the income amount depending on the wa
 ![image](https://user-images.githubusercontent.com/25606221/195637687-f41f2ef2-7108-4d39-bbce-5343ada5a2ea.png)
 
 ## Disintegration
-The [ruthenium 106](https://fr.wikipedia.org/wiki/Ruth%C3%A9nium) $(^{106}Ru)$  radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain transactions. The following formula is applied before each transaction and after the last one, to obtain the disintegrated wallet amount:
+The [ruthenium 106](https://fr.wikipedia.org/wiki/Ruth%C3%A9nium) $(^{106}Ru)$  radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain [transactions](#transaction). The following formula is applied before each [transaction](#transaction) and after the last one, to obtain the disintegrated wallet amount:
 
 ${λ}$: the decay constant  
 ${t_{1/2}}$: the $^{106}Ru$ half-life  
