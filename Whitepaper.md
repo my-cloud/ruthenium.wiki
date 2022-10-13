@@ -6,42 +6,47 @@ With the rise of cryptocurrencies, many protocols present innovative ideas based
 
 # Ruthenium : Anticapitalist electronic cash system
 The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, although it does have some differences. The main differences are: 
-* Wallet amount decreases over time
-* Validators rewards depend on their wallet amount
-* Node selection is based on Proof of Humanity
+* Wallet amount decreases over time.
+* Each wallet receives an income based on its amount if it is registered in [Proof of Humanity](proof-of-humanity).
+* Each validator node must be registered in [Proof of Humanity](https://app.proofofhumanity.id/).
 
-## 1. Transactions
+## Transactions
 The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain:
-* The wallet recipient’s address
-* The wallet sender’s address
-* The sender’s public key
-* The signature
-* The amount
+* The wallet recipient’s address.
+* The wallet sender’s address.
+* The sender’s public key.
+* The signature.
+* The amount.
 
 The sender’s public key is needed to verify the transaction signature when validating a new block.
 
-## 2. Network
+## Network
 The steps to run the network are as follows:
 1. New transactions are broadcast to all nodes.
-2. Every minute, each node collects new transactions into a block.
-3. Every 10 seconds, each node validates the new block of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
-4. Nodes accept the block only if all transactions in it are valid and not already spent.
-5. Nodes express their acceptance of the block creating the next block in the chain, using the hash of the accepted block as the previous hash.
+1. Every minute, each node collects new transactions into a block.
+1. Every 10 seconds, each node validates the new block of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
+1. Nodes accept the block only if all transactions in it are valid and not already spent.
+1. Nodes express their acceptance of the block creating the next block in the chain, using the hash of the accepted block as the previous hash.
 
 Nodes favor the longest chains and select the one created by the oldest validator.
  
-## 3. Validation
-In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the Proof of Humanity, which ensures that a real human is running only one node. Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
+## Validation
+In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](https://app.proofofhumanity.id/), which ensures that a real human is running only one node. Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
 1. Check if the previous block referenced by the block exists and is valid.
-2. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
-3. Check that there is one or only one reward per block.
-4. Check that the reward amount is valid.
-5. Check that the total transactions amount to and from a wallet address is less than the wallet.
-6. Check that the reward recipient’s Proof of Humanity is valid for the last block.
+1. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
+1. Check that there is one or only one reward per block.
+1. Check that the reward amount is valid.
+1. Check that the total transactions amount to and from a wallet address is less than the wallet amount.
+1. Check that the reward recipient’s [Proof of Humanity](https://app.proofofhumanity.id/) is valid for the last block.
 
-Proof of Humanity is a concept concretized by Santi Siri (https://app.proofofhumanity.id/). It ensures that one real human owns only one wallet address. Using this principle, Ruthenium allows only one node per real human.
+## Proof of Humanity
+Proof of Humanity is a concept concretized by [Santiago Siri](https://www.linkedin.com/in/santisiri/): https://app.proofofhumanity.id/. It ensures that one real human owns only one wallet address.
 
-## 4. Rewards
+Using this principle:
+* Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address used by its validator node.
+* Ruthenium pay a basic income to human registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
+
+## Rewards
 Each time a validator node creates a new block, it deserves a reward. If its block is not selected by the other nodes to be in the blockchain, this reward, decreased according to the Ruthenium half-life, will be added to the reward of the next created block. For one minute, the reward calculus formula is as follows:
 
 ${A}$: the validator wallet amount
@@ -52,7 +57,7 @@ $$
 
 ![image](https://user-images.githubusercontent.com/25606221/192520301-c85847c6-2132-415b-99b4-182514e1c4be.png)
 
-## 5. Disintegration
+## Disintegration
 The [ruthenium 106](https://fr.wikipedia.org/wiki/Ruth%C3%A9nium) $(^{106}Ru)$  radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain transactions. The following formula is applied before each transaction and after the last one, to obtain the disintegrated wallet amount:
 
 ${λ}$: the decay constant  
@@ -81,9 +86,9 @@ Combining the disintegration with the rewards, any validator wallet amount tends
 
 ![image](https://user-images.githubusercontent.com/25606221/192496633-f8d940ef-f8ce-4717-91e9-027ca6383ff9.png)
 
-## 6. Scalability
+## Scalability
 *To be described*
-## 7. Deflation
+## Deflation
 *To be described*
 
 
