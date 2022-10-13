@@ -10,7 +10,7 @@ The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, alth
 * Each wallet receives an income based on its amount if it is registered in [Proof of Humanity](#proof-of-humanity).
 * Each validator node must be registered in [Proof of Humanity](#proof-of-humanity).
 
-## Transactions
+## Transaction
 The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Each transaction contains:
 * The wallet recipient’s address.
 * The wallet sender’s address.
@@ -31,7 +31,7 @@ The steps to run the network are as follows:
 
 Nodes favor the longest chains and select the one created by the oldest validator.
 
-## Blocks
+## Block
 ### Creation
 In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Among these trusted nodes, the one which have not been selected for the longest time is selected to create the next block. Each block contains:
 * The creation timestamp.
@@ -39,7 +39,7 @@ In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protoco
 * The transactions.
 * The addresses registered in the [Proof of Humanity](#proof-of-humanity) at this block creation time.
 
-### Rewards
+### Reward
 Each time a validator node [creates a new block](#creation), it deserves a reward. The reward amount is equivalent to the addition of the fees of each transaction of the created block.
 
 ### Validation
