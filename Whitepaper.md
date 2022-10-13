@@ -23,21 +23,25 @@ The sender’s public key is needed to verify the transaction signature when val
 ## Network
 The steps to run the network are as follows:
 1. New transactions are broadcast to all nodes.
-1. Every minute, each node collects new transactions into a block.
+1. Every minute, each node [collects new transactions into a block](#creation).
 1. Every 10 seconds, each node [validates the new blocks](#validation) of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
 1. Nodes accept the block only if all transactions in it are valid and not already spent.
 1. Nodes express their acceptance of the block [creating the next block](#creation) in the chain, using the hash of the accepted block as the previous hash.
 
 Nodes favor the longest chains and select the one created by the oldest validator.
 
-## Creation
+## Blocks
+### Creation
 In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Among these trusted nodes, the one which have not been selected for the longest time is selected to create the next block. Each block contains:
 * The creation timestamp.
 * The previous block hash.
 * The transactions.
 * The addresses registered in the [Proof of Humanity](#proof-of-humanity) at this block creation time.
 
-## Validation
+### Rewards
+Each time a validator node [creates a new block](#creation), it deserves a reward. The reward amount is equivalent to the addition the fees of each transaction of the created block.
+
+### Validation
 Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
 1. Check if the previous block referenced by the block exists and is valid.
 1. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
@@ -52,9 +56,6 @@ Proof of Humanity is a concept concretized by [Santiago Siri](https://www.linked
 Using this principle:
 * Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address used by its validator node.
 * Ruthenium pay a basic income to human registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
-
-## Rewards
-Each time a validator node creates a new block, it deserves a reward.
 
 ## Income
 Each single human is elligible to receives an income. To receive this income, only the two following things are needed:
