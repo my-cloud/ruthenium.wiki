@@ -11,7 +11,7 @@ The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, alth
 * Each validator node must be registered in [Proof of Humanity](#proof-of-humanity).
 
 ## Transactions
-The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain:
+The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Each transaction contains:
 * The wallet recipient’s address.
 * The wallet sender’s address.
 * The sender’s public key.
@@ -24,20 +24,27 @@ The sender’s public key is needed to verify the transaction signature when val
 The steps to run the network are as follows:
 1. New transactions are broadcast to all nodes.
 1. Every minute, each node collects new transactions into a block.
-1. Every 10 seconds, each node validates the new block of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
+1. Every 10 seconds, each node [validates the new blocks](#validation) of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
 1. Nodes accept the block only if all transactions in it are valid and not already spent.
-1. Nodes express their acceptance of the block creating the next block in the chain, using the hash of the accepted block as the previous hash.
+1. Nodes express their acceptance of the block [creating the next block](#creation) in the chain, using the hash of the accepted block as the previous hash.
 
 Nodes favor the longest chains and select the one created by the oldest validator.
- 
+
+## Creation
+In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Among these trusted nodes, the one which have not been selected for the longest time is selected to create the next block. Each block contains:
+* The creation timestamp.
+* The previous block hash.
+* The transactions.
+* The addresses registered in the [Proof of Humanity](#proof-of-humanity) at this block creation time.
+
 ## Validation
-In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
+Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
 1. Check if the previous block referenced by the block exists and is valid.
 1. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
-1. Check that there is one or only one reward per block.
-1. Check that the reward amount is valid.
+1. Check that there is one or only one [reward](#rewards) per block.
+1. Check that the [reward](#rewards) amount is valid.
 1. Check that the total transactions amount to and from a wallet address is less than the wallet amount.
-1. Check that the reward recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last block.
+1. Check that the [reward](#rewards) recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last block.
 
 ## Proof of Humanity
 Proof of Humanity is a concept concretized by [Santiago Siri](https://www.linkedin.com/in/santisiri/): https://app.proofofhumanity.id/. It ensures that one real human owns only one wallet address.
@@ -47,15 +54,26 @@ Using this principle:
 * Ruthenium pay a basic income to human registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
 
 ## Rewards
-Each time a validator node creates a new block, it deserves a reward. If its block is not selected by the other nodes to be in the blockchain, this reward, decreased according to the Ruthenium half-life, will be added to the reward of the next created block. For one minute, the reward calculus formula is as follows:
+Each time a validator node creates a new block, it deserves a reward.
 
-${A}$: the validator wallet amount
+## Income
+Each single human is elligible to receives an income. To receive this income, only the two following things are needed:
+* Being registered in the [Proof of Humanity](#proof-of-humanity) with an Ethereum wallet address
+* Having spent some tokens from a Ruthenium wallet having the same address than the Ethereum one used to register in the [Proof of Humanity](#proof-of-humanity)
+
+It means that, if the [Proof of Humanity](#proof-of-humanity) registration expires, a new registration and a new spending is required to get the income.
+
+For each minute, the income calculus formula is as follows:
+
+${A}$: the wallet amount
 
 $$
-reward=A^{0.54692829}
+income=A^{0.54692829}
 $$
 
-![image](https://user-images.githubusercontent.com/25606221/192520301-c85847c6-2132-415b-99b4-182514e1c4be.png)
+![image](https://user-images.githubusercontent.com/25606221/195610293-cce4bfd4-1592-4a31-88cb-70b8af86dda9.png)
+
+The figure above presents the evolution of the income amount depending on the wallet amount. We can see that the highest income amount (0.0282 Ruthenium per minute) is reached for a wallet amount of around 26,000 Rutheniums.
 
 ## Disintegration
 The [ruthenium 106](https://fr.wikipedia.org/wiki/Ruth%C3%A9nium) $(^{106}Ru)$  radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain transactions. The following formula is applied before each transaction and after the last one, to obtain the disintegrated wallet amount:
@@ -80,11 +98,11 @@ $$
 newA=A^{λ*elapsedTime} 
 $$
 
-Combining the disintegration with the rewards, any validator wallet amount tends to 100,000 Rutheniums:
-* A validator holding more than 100,000 Rutheniums will see its wallet amount decrease over time.
-* A validator holding less than 100,000 Rutheniums will see its wallet amount increase over time.
+As we can see in the figure below, combining the disintegration with the [income](#income), any wallet amount tends to 100,000 Rutheniums:
+* A human holding more than 100,000 Rutheniums will see its wallet amount decrease over time.
+* A human holding less than 100,000 Rutheniums will see its wallet amount increase over time.
 
-![image](https://user-images.githubusercontent.com/25606221/192496633-f8d940ef-f8ce-4717-91e9-027ca6383ff9.png)
+![image](https://user-images.githubusercontent.com/25606221/195612116-a86a6a97-695a-4c68-8462-17bc81c2ce3b.png)
 
 ## Scalability
 *To be described*
@@ -93,6 +111,6 @@ Combining the disintegration with the rewards, any validator wallet amount tends
 
 
 # Conclusion
-The Ruthenium protocol is designed to remove any interest in speculating on the value of its token. It would be to make profits of more than 200% a year just to keep the initial amount, which seems unattainable and unnecessary; a speculator will privilege other assets. With this protocol, capitalization is also not profitable beyond 100,000 tokens. This cryptocurrency is destined to be used for fair trade and responds to the need for universal income increasingly demanded by the population. It is much more lucrative to benefit from the rewards by validating new blocks than by hoping to get dividends via any financial investment. Finally, since the selection of nodes is based on the [Proof of Humanity](#proof-of-humanity) and not on an energy-consuming algorithm, this protocol also addresses the environmental issue by proposing a sustainable monetary system.
+The Ruthenium protocol is designed to remove any interest in speculating on the value of its token. It would be to make profits of more than 200% a year just to keep the initial amount, which seems unattainable and unnecessary; a speculator will privilege other assets. With this protocol, capitalization is also not profitable beyond 100,000 tokens. This cryptocurrency is destined to be used for fair trade and responds to the need for universal income increasingly demanded by the population. It is much more lucrative to benefit from the [income](#income) or from the [rewards](#rewards) by validating new blocks than by hoping to get dividends via any financial investment. Finally, since the selection of nodes is based on the [Proof of Humanity](#proof-of-humanity) and not on an energy-consuming algorithm, this protocol also addresses the environmental issue by proposing a sustainable monetary system.
 
 This concept will only come to life with the massive participation of contributors. Each connection of a new validator node to the network will strengthen its robustness. Each user who makes transactions through this protocol will give more credit to the project.
