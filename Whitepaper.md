@@ -8,7 +8,7 @@ With the rise of cryptocurrencies, many protocols present innovative ideas based
 The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, although it does have some differences. The main differences are: 
 * Wallet amount decreases over time.
 * Each wallet receives an income based on its amount if it is registered in [Proof of Humanity](#proof-of-humanity).
-* Each validator node must be registered in [Proof of Humanity](Whitepaper#proof-of-humanity).
+* Each validator node must be registered in [Proof of Humanity](#proof-of-humanity).
 
 ## Transactions
 The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain:
@@ -31,13 +31,13 @@ The steps to run the network are as follows:
 Nodes favor the longest chains and select the one created by the oldest validator.
  
 ## Validation
-In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](https://app.proofofhumanity.id/), which ensures that a real human is running only one node. Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
+In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
 1. Check if the previous block referenced by the block exists and is valid.
 1. Check that the timestamp of the block is exactly 1 minute greater than that of the previous block and is not in the future.
 1. Check that there is one or only one reward per block.
 1. Check that the reward amount is valid.
 1. Check that the total transactions amount to and from a wallet address is less than the wallet amount.
-1. Check that the reward recipient’s [Proof of Humanity](https://app.proofofhumanity.id/) is valid for the last block.
+1. Check that the reward recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last block.
 
 ## Proof of Humanity
 Proof of Humanity is a concept concretized by [Santiago Siri](https://www.linkedin.com/in/santisiri/): https://app.proofofhumanity.id/. It ensures that one real human owns only one wallet address.
@@ -93,6 +93,6 @@ Combining the disintegration with the rewards, any validator wallet amount tends
 
 
 # Conclusion
-The Ruthenium protocol is designed to remove any interest in speculating on the value of its token. It would be to make profits of more than 200% a year just to keep the initial amount, which seems unattainable and unnecessary; a speculator will privilege other assets. With this protocol, capitalization is also not profitable beyond 100,000 tokens. This cryptocurrency is destined to be used for fair trade and responds to the need for universal income increasingly demanded by the population. It is much more lucrative to benefit from the rewards by validating new blocks than by hoping to get dividends via any financial investment. Finally, since the selection of nodes is based on the Proof of Humanity and not on an energy-consuming algorithm, this protocol also addresses the environmental issue by proposing a sustainable monetary system.
+The Ruthenium protocol is designed to remove any interest in speculating on the value of its token. It would be to make profits of more than 200% a year just to keep the initial amount, which seems unattainable and unnecessary; a speculator will privilege other assets. With this protocol, capitalization is also not profitable beyond 100,000 tokens. This cryptocurrency is destined to be used for fair trade and responds to the need for universal income increasingly demanded by the population. It is much more lucrative to benefit from the rewards by validating new blocks than by hoping to get dividends via any financial investment. Finally, since the selection of nodes is based on the [Proof of Humanity](#proof-of-humanity) and not on an energy-consuming algorithm, this protocol also addresses the environmental issue by proposing a sustainable monetary system.
 
 This concept will only come to life with the massive participation of contributors. Each connection of a new validator node to the network will strengthen its robustness. Each user who makes transactions through this protocol will give more credit to the project.
