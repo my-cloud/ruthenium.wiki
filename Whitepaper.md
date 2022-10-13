@@ -17,6 +17,7 @@ The term "transaction" is used in Ruthenium to refer to the signed data package 
 * The sender’s public key.
 * The signature.
 * The amount.
+* The fee.
 
 The sender’s public key is needed to verify the transaction signature when validating a new block.
 
@@ -39,7 +40,7 @@ In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protoco
 * The addresses registered in the [Proof of Humanity](#proof-of-humanity) at this block creation time.
 
 ### Rewards
-Each time a validator node [creates a new block](#creation), it deserves a reward. The reward amount is equivalent to the addition the fees of each transaction of the created block.
+Each time a validator node [creates a new block](#creation), it deserves a reward. The reward amount is equivalent to the addition of the fees of each transaction of the created block.
 
 ### Validation
 Each node checks the blockchain by checking all new blocks. A block whose reference is not known by the validator node is considered as a new block. The algorithm for checking if a new block is valid is as follows:
