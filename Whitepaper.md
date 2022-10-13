@@ -53,7 +53,7 @@ Each node checks the blockchain by checking all new [blocks](#block). A [block](
 1. Check that the [reward](#rewards) recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last [block](#block).
 
 ## Proof of Humanity
-Proof of Humanity is a concept concretized by [Santiago Siri](https://www.linkedin.com/in/santisiri/): https://app.proofofhumanity.id/. It ensures that one real human owns only one wallet address.
+[Proof of Humanity][1] is a concept concretized by [Santiago Siri][2]. It ensures that one real human owns only one wallet address.
 
 Using this principle:
 * Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address used by its validator node.
@@ -79,7 +79,7 @@ The figure below presents the evolution of the income amount depending on the wa
 ![image](https://user-images.githubusercontent.com/25606221/195637687-f41f2ef2-7108-4d39-bbce-5343ada5a2ea.png)
 
 ## Disintegration
-The [ruthenium 106](https://fr.wikipedia.org/wiki/Ruth%C3%A9nium) $(^{106}Ru)$  radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain [transactions](#transaction). The following formula is applied before each [transaction](#transaction) and after the last one, to obtain the disintegrated wallet amount:
+The [ruthenium][3] 106 $(^{106}Ru)$ radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain [transactions](#transaction). The following formula is applied before each [transaction](#transaction) and after the last one, to obtain the disintegrated wallet amount:
 
 ${λ}$: the decay constant  
 ${t_{1/2}}$: the $^{106}Ru$ half-life  
@@ -117,3 +117,10 @@ As we can see in the figure below, combining the disintegration with the [income
 The Ruthenium protocol is designed to remove any interest in speculating on the value of its token. It would be to make profits of more than 200% a year just to keep the initial amount, which seems unattainable and unnecessary; a speculator will privilege other assets. With this protocol, capitalization is also not profitable beyond 100,000 tokens. This cryptocurrency is destined to be used for fair trade and responds to the need for universal [income](#income) increasingly demanded by the population. It is much more lucrative to benefit from the [income](#income) or from the [rewards](#rewards) by [validating](#validation) new [blocks](#block) than by hoping to get dividends via any financial investment. Finally, since the selection of nodes is based on the [Proof of Humanity](#proof-of-humanity) and not on an energy-consuming algorithm, this protocol also addresses the environmental issue by proposing a sustainable monetary system.
 
 This concept will only come to life with the massive participation of contributors. Each connection of a new validator node to the network will strengthen its robustness. Each user who makes [transactions](#transaction) through this protocol will give more credit to the project.
+
+***
+**REFERENCES**
+
+[1]: https://app.proofofhumanity.id/ "Proof of Humanity website"
+[2]: https://www.linkedin.com/in/santisiri/ "Santiago Siri LinkedIn profile"
+[3]: https://fr.wikipedia.org/wiki/Ruth%C3%A9nium "Ruthenium wikipedia page"
