@@ -71,9 +71,9 @@ $$
 income=A^{0.54692829}
 $$
 
-![image](https://user-images.githubusercontent.com/25606221/195610293-cce4bfd4-1592-4a31-88cb-70b8af86dda9.png)
+The figure below presents the evolution of the income amount depending on the wallet amount. We can see that the highest income amount (0.0282 Ruthenium per minute) is reached for a wallet amount of around 26,000 Rutheniums.
 
-The figure above presents the evolution of the income amount depending on the wallet amount. We can see that the highest income amount (0.0282 Ruthenium per minute) is reached for a wallet amount of around 26,000 Rutheniums.
+![image](https://user-images.githubusercontent.com/25606221/195610293-cce4bfd4-1592-4a31-88cb-70b8af86dda9.png)
 
 ## Disintegration
 The [ruthenium 106](https://fr.wikipedia.org/wiki/Ruth%C3%A9nium) $(^{106}Ru)$  radioisotope has a half-life of 373.59 days. Following this principle, Ruthenium wallet addresses disintegrate. The wallet amount is calculated on demand, reading the blockchain transactions. The following formula is applied before each transaction and after the last one, to obtain the disintegrated wallet amount:
