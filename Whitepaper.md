@@ -7,8 +7,8 @@ With the rise of cryptocurrencies, many protocols present innovative ideas based
 # Ruthenium : Anticapitalist electronic cash system
 The Ruthenium blockchain is in many ways similar to the Bitcoin blockchain, although it does have some differences. The main differences are: 
 * Wallet amount decreases over time.
-* Each wallet receives an income based on its amount if it is registered in [Proof of Humanity](proof-of-humanity).
-* Each validator node must be registered in [Proof of Humanity](https://app.proofofhumanity.id/).
+* Each wallet receives an income based on its amount if it is registered in [Proof of Humanity](#proof-of-humanity).
+* Each validator node must be registered in [Proof of Humanity](Whitepaper#proof-of-humanity).
 
 ## Transactions
 The term "transaction" is used in Ruthenium to refer to the signed data package that stores an amount to be sent from a sender wallet to a recipient wallet. Transactions contain:
