@@ -118,9 +118,6 @@ The Ruthenium protocol is designed to remove any interest in speculating on the 
 
 This concept will only come to life with the massive participation of contributors. Each connection of a new validator node to the network will strengthen its robustness. Each user who makes [transactions](#transaction) through this protocol will give more credit to the project.
 
-***
-**REFERENCES**
-
 [1]: https://app.proofofhumanity.id/ "Proof of Humanity website"
 [2]: https://www.linkedin.com/in/santisiri/ "Santiago Siri LinkedIn profile"
 [3]: https://en.wikipedia.org/wiki/Ruthenium "Ruthenium wikipedia page"
