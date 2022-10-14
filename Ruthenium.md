@@ -1,5 +1,5 @@
 ***
-Ruthenium is a blockchain motivating to not capitalize tokens.
+Ruthenium is a blockchain protocol motivating to not capitalize tokens.
 
 This wiki home page synthetize its main principles. For further details, please read the [whitepaper](/my-cloud/ruthenium/wiki/Whitepaper)
 ***
