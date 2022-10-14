@@ -18,7 +18,7 @@ There are two ways to easily connect to the Ruthenium blockchain network. You ca
 * Option B: using docker image
   * Pull the image:
     ```
-    sudo docker pull ghcr.io/my-cloud/ruthenium:main
+    sudo docker pull ghcr.io/my-cloud/ruthenium:latest
     ```
 
 ### Launch
@@ -35,7 +35,7 @@ There are two ways to easily connect to the Ruthenium blockchain network. You ca
 * Option B: using docker image
   * Run the node:
     ```
-    sudo docker run -p 8106:8106 -ti ghcr.io/my-cloud/ruthenium:main \app\node -host-ip=<your external IP address> -private-key=<private key>
+    sudo docker run -p 8106:8106 -ti ghcr.io/my-cloud/ruthenium:latest \app\node -host-ip=<your external IP address> -private-key=<private key>
     ```
   * Run the ui:
     ```
