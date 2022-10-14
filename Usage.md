@@ -39,7 +39,7 @@ There are two ways to easily use the blockchain. You can either use your own bui
     ```
   * Run the ui:
     ```
-    sudo docker run -p 8080:8080 -ti ghcr.io/my-cloud/ruthenium:main \app\ui -private-key=<private key>
+    sudo docker run -p 8080:8080 -ti ghcr.io/my-cloud/ruthenium:latest \app\ui -private-key=<private key>
     ```
 * Using a web browser, go to:
   * http://localhost:8080
