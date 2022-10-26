@@ -3,11 +3,11 @@ There are two ways to use the Ruthenium blockchain. You can either use your own 
 
 ### Prerequisites
 * Option A: using sources
-  * [Go](https://go.dev/dl/) >= 1.17
+  * [![Go](https://img.shields.io/github/go-mod/go-version/my-cloud/ruthenium?logo=go)](https://go.dev/dl/)
 * Option B: using docker image
-  * [Docker](https://www.docker.com/)
+  * [![Docker](https://img.shields.io/badge/docker-grey.svg?logo=docker)](https://www.docker.com/)
 * Your DNS port 8106 must be open.
-* You must be registered in the [Proof of Humanity](https://app.proofofhumanity.id/) registry with an Ethereum wallet address for which you are the owner of the `<private key>`.
+* You must be registered in the [Proof of Humanity](https://github.com/my-cloud/ruthenium/Whitepaper#proof-of-humanity) registry with an Ethereum wallet address for which you are the owner of the `<private key>`.
 
 ### Installation
 * Option A: using sources
