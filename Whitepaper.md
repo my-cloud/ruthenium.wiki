@@ -37,7 +37,7 @@ In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protoco
 * The creation timestamp.
 * The previous block hash.
 * The [transactions](#transaction).
-* The addresses registered in the [Proof of Humanity](#proof-of-humanity) at this block creation time.
+* The addresses registered in the [Proof of Humanity](#proof-of-humanity) registry at this block creation time.
 
 ### Reward
 Each time a validator node [creates](#creation) a new block](#block), it deserves a reward. The reward amount is equivalent to the addition of the fees of each [transaction](#transaction) of the created [block](#block).
