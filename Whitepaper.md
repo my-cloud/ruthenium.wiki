@@ -57,7 +57,7 @@ Each node checks the blockchain by checking all new [blocks](#block). A [block](
 
 Using this principle:
 * Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address used by its validator node.
-* Ruthenium pay a basic [income](#income) to human registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
+* Ruthenium pays a basic [income](#income) to humans registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
 
 ## Income
 Each single human is elligible to receives an income. To receive this income, only the two following things are needed:
