@@ -48,20 +48,20 @@ There are two ways to use the Ruthenium blockchain. You can either use your own 
 ## Program arguments
 ### Node
 ```
--mnemonic: The mnemonic (optional)
+-mnemonic: The mnemonic (required if the private key is not provided)
 -derivation-path: The derivation path (unused if the mnemonic is omitted, default: "m/44'/60'/0'/0/0")
 -password: The mnemonic password (unused if the mnemonic is omitted)
--privateKey: The private key (will be generated if not provided)
+-privateKey: The private key (required if the mnemonic is not provided, unused if the mnemonic is provided)
 -port: TCP port number for blockchain server (default: 8106)
 -log-level: The log level (default: "info")
 ```
 
 ### UI
 ```
--mnemonic: The mnemonic (optional)
+-mnemonic: The mnemonic (required if the private key is not provided)
 -derivation-path: The derivation path (unused if the mnemonic is omitted, default: "m/44'/60'/0'/0/0")
 -password: The mnemonic password (unused if the mnemonic is omitted)
--private-key: The private key (will be generated if not provided)
+-private-key: The private key (required if the mnemonic is not provided, unused if the mnemonic is provided)
 -port: TCP port number for blockchain server (default: 8080)
 -host-ip: The node host IP address
 -host-port: The node host port (default: 8106)
