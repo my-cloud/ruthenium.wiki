@@ -60,9 +60,9 @@ Using this principle:
 * Ruthenium pays a basic [income](#income) to humans registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
 
 ## Income
-Each single human is elligible to receives an income. To receive this income, only the two following things are needed:
-* Being registered in the [Proof of Humanity](#proof-of-humanity) with an Ethereum wallet address
-* Having spent some tokens from a Ruthenium wallet having the same address than the Ethereum one used to register in the [Proof of Humanity](#proof-of-humanity)
+Each single human is eligible to receive an income. To receive this income, only the two following things are needed:
+* Being registered in the [Proof of Humanity](#proof-of-humanity) registry with an Ethereum wallet address.
+* Having spent some tokens from a Ruthenium wallet having the same address as the Ethereum one used to register in the [Proof of Humanity](#proof-of-humanity) registry.
 
 It means that, if the [Proof of Humanity](#proof-of-humanity) registration expires, a new registration and a new spending is required to get the income.
 
