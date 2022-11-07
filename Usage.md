@@ -7,7 +7,7 @@ There are two ways to use the Ruthenium blockchain. You can either use your own 
 * Option B: using docker image
   * [![Docker](https://img.shields.io/badge/docker-grey.svg?logo=docker)](https://www.docker.com/)
 * Your DNS port 8106 must be open.
-* You must be registered in the [Proof of Humanity](../Whitepaper#proof-of-humanity) registry with an Ethereum wallet address for which you are the owner of the `<private key>`.
+* You must be registered in the [Proof of Humanity](Whitepaper#proof-of-humanity) registry with an Ethereum wallet address for which you are the owner of the `<private key>`.
 
 ### Installation
 * Option A: using sources
