@@ -99,7 +99,7 @@ elapsedTime=newTimestamp–lastTimestamp
 $$
 
 $$
-newA=A^{λ*elapsedTime} 
+newA=A^{-λ*elapsedTime} 
 $$
 
 As we can see in the figure below, combining the disintegration with the [income](#income), any wallet amount tends to 100,000 Rutheniums:
