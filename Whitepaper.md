@@ -22,28 +22,24 @@ The term "transaction" is used in Ruthenium to refer to the signed data package 
 
 The sender’s public key is needed to verify the transaction signature when [validating](#validation) a new [block](#block).
 
-## Network
-The steps to run the network are as follows:
-1. New [transactions](#transaction) are broadcast to all nodes.
-1. Every minute, each node [collects](#creation) new [transactions](#transaction) into a [block](#block).
-1. Every 10 seconds, each node [validates](#validation) the new [blocks](#blocks) of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
-1. Nodes accept the [block](#block) only if all [transactions](#transaction) in it are [valid](#validation) and not already spent.
-1. Nodes express their acceptance of the [block](#block) [creating](#creation) the next [block](#block) in the chain, using the hash of the accepted [block](#block) as the previous hash.
-
-Nodes favor the longest chains and select the one created by the oldest validator.
-
 ## Block
-### Creation
-In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses the [Proof of Humanity](#proof-of-humanity), which ensures that a real human is running only one node. Among these trusted nodes, the one which have not been selected for the longest time is selected to create the next block. Each block contains:
+The term "block" is used in Ruthenium to refer to the signed data package that stores transacions. Each block contains:
 * The creation timestamp.
 * The previous block hash.
 * The [transactions](#transaction).
 * The addresses registered in the [Proof of Humanity](#proof-of-humanity) registry at this block creation time.
 
-### Reward
-A validator gets a reward each time he [creates](#creation) a new [block](#block). The reward amount is equivalent to the addition of the fees of each [transaction](#transaction) of the created [block](#block).
+## Network
+The steps to run the network are as follows:
+1. New [transactions](#transaction) are broadcast to all nodes.
+1. Every minute, each node collects new [transactions](#transaction) into a [block](#block).
+1. Every 10 seconds, each node [validates](#validation) the new [blocks](#blocks) of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
+1. Nodes accept the [block](#block) only if all [transactions](#transaction) in it are [valid](#validation) and not already spent.
+1. Nodes express their acceptance of the [block](#block) creating the next [block](#block) in the chain, using the hash of the accepted [block](#block) as the previous hash.
 
-### Validation
+Nodes favor the longest chains and select the one created by the oldest validator.
+
+## Validation
 Each node checks the blockchain by checking all new [blocks](#block). A [block](#block) whose reference is not known by the validator node is considered a new [block](#block). The algorithm for checking if a new [block](#block) is valid is as follows:
 1. Check if the previous [block](#block) referenced by the [block](#block) exists and is valid.
 1. Check that the timestamp of the [block](#block) is exactly 1 minute greater than that of the previous [block](#block) and is not in the future.
@@ -54,11 +50,18 @@ Each node checks the blockchain by checking all new [blocks](#block). A [block](
 1. Check that the [reward](#rewards) recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last [block](#block).
 
 ## Proof of Humanity
+In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protocol uses Proof of Humanity to ensure that a real human is running only one node.
+
 [Proof of Humanity][1] is a concept concretized by [Santiago Siri][2]. It ensures that one real human owns only one wallet address.
 
 Using this principle:
 * Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address used by its validator node.
 * Ruthenium pays a basic [income](#income) to humans registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
+
+Among the trusted nodes, the one which have not been selected for the longest time is selected to create the next block.
+
+## Reward
+A validator gets a reward each time he [validates](#validation) a new [block](#block). The reward amount is equivalent to the addition of the fees of each [transaction](#transaction) of the created [block](#block).
 
 ## Income
 Each single human is eligible to receive an income. To receive this income, only the two following things are needed:
