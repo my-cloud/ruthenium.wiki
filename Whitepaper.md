@@ -69,10 +69,10 @@ It means that, if the [Proof of Humanity](#proof-of-humanity) registration expir
 
 For each minute, the income calculus formula is as follows:
 
-${A}$: the wallet amount
+${N}$: the wallet amount  
 
 $$
-income=A^{0.54692829}
+income=N^{0.54692829}
 $$
 
 The figure below presents the evolution of the income amount depending on the wallet amount. We can see that the highest income amount (0.0282 Ruthenium per minute) is reached for a wallet amount of around 26,000 Rutheniums.
@@ -84,22 +84,16 @@ The [ruthenium][3] 106 $(^{106}Ru)$ [radioisotope][4] has a half-life of 373.59 
 
 ${λ}$: the decay constant  
 ${t_{1/2}}$: the $^{106}Ru$ half-life  
-${lastTimestamp}$: the block timestamp of the previous transaction  
-${newTimestamp}$: the block timestamp of the new transaction  
-${elapsedTime}$: the time since the last transaction  
-${A}$: the wallet amount before disintegration  
-${newA}$: the wallet amount after disintegration  
+${t}$: the elapsed time  
+${N_0}$: the wallet initial amount  
+${N_t}$: the wallet amount at time ${t}$
 
 $$
-λ=log⁡(2)/t_{1/2} 
-$$
-
-$$
-elapsedTime=newTimestamp–lastTimestamp 
+λ=log⁡(2)/t_{1/2}
 $$
 
 $$
-newA=A^{-λ*elapsedTime} 
+N_t=N_0e^{-λt}
 $$
 
 As we can see in the figure below, combining the disintegration with the [income](#income), any wallet amount tends to 100,000 Rutheniums:
