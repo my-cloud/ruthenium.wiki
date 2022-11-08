@@ -41,7 +41,7 @@ In Ruthenium, trust is not based on Proof of Work or Proof of Stake. The protoco
 * The addresses registered in the [Proof of Humanity](#proof-of-humanity) registry at this block creation time.
 
 ### Reward
-Each time a validator node [creates](#creation) a new block](#block), it deserves a reward. The reward amount is equivalent to the addition of the fees of each [transaction](#transaction) of the created [block](#block).
+A validator gets a reward each time he [creates](#creation) a new [block](#block). The reward amount is equivalent to the addition of the fees of each [transaction](#transaction) of the created [block](#block).
 
 ### Validation
 Each node checks the blockchain by checking all new [blocks](#block). A [block](#block) whose reference is not known by the validator node is considered a new [block](#block). The algorithm for checking if a new [block](#block) is valid is as follows:
