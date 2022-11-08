@@ -40,12 +40,14 @@ The steps to run the network are as follows:
 Nodes favor the longest chains and select the one created by the oldest validator.
 
 ## Validation
-Each node validates the pending [transactions](#transaction) before adding them to the next block. The algorithm for checking if a [transaction](#transaction) is valid is as follows:
+Each node validates the pending [transactions](#transaction) before adding them to the next block. The algorithm for checking if the [transactions](#transaction) are valid is as follows:
 1. Check that the timestamp of the [transaction](#transaction) is greater than that of the previous [block](#block) and is less than 2 minutes in the future.
 1. Check that there is one or only one [reward](#reward) per [block](#block).
-1. Check that each [transaction](#transaction) is not already in the blockchain.
+1. Check that each [transaction](#transaction) timestamp is valid.
 1. Check that each [transaction](#transaction) signature is valid.
 1. Check that the total [transactions](#transaction) amount to and from a wallet address is less than the wallet amount.
+
+Then, all valid transactions are added to a new [block](#block) with an additional [reward](#reward) [transaction](#transaction).
 
 ## Verification
 Each node checks the blockchain by checking all new [blocks](#block). A [block](#block) whose reference is not known by the validator node is considered a new [block](#block). The algorithm for checking if a new [block](#block) is valid is as follows:
@@ -53,6 +55,7 @@ Each node checks the blockchain by checking all new [blocks](#block). A [block](
 1. Check that the timestamp of the [block](#block) is exactly 1 minute greater than that of the previous [block](#block) and is not in the future.
 1. Check that there is one or only one [reward](#reward) per [block](#block).
 1. Check that the [reward](#reward) amount is valid.
+1. Check that each [transaction](#transaction) timestamp is valid.
 1. Check that each [transaction](#transaction) signature is valid.
 1. Check that the total [transactions](#transaction) amount to and from a wallet address is less than the wallet amount.
 1. Check that the [reward](#reward) recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last [block](#block).
