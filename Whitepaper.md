@@ -32,7 +32,7 @@ The term "block" is used in Ruthenium to refer to the signed data package that s
 ## Network
 The steps to run the network are as follows:
 1. New [transactions](#transaction) are broadcast to all nodes.
-1. Every minute, each node collects new [transactions](#transaction) into a [block](#block).
+1. Every minute, each node [collects](#validation) new [transactions](#transaction) into a [block](#block).
 1. Every 10 seconds, each node [verifies](#verification) the new [blocks](#block) of the neighbor’s nodes, selects one of them and broadcasts it to all nodes.
 1. Nodes accept the [block](#block) only if all [transactions](#transaction) in it are [valid](#verification) and not already spent.
 1. Nodes express their acceptance of the [block](#block) [creating](#validation) the next [block](#block) in the chain, using the hash of the accepted [block](#block) as the previous hash.
