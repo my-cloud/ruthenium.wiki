@@ -109,8 +109,8 @@ N_t=N_0e^{-λt}
 $$
 
 As we can see in the figure below, combining the disintegration with the [income](#income), any wallet amount tends to 100,000 Rutheniums:
-* A human holding more than 100,000 Rutheniums will see its wallet amount decrease over time.
-* A human holding less than 100,000 Rutheniums will see its wallet amount increase over time.
+* If a human holds more than 100,000 Rutheniums, his wallet amount will decrease over time.
+* If a human holds less than 100,000 Rutheniums, his wallet amount will increase over time.
 
 ![image](https://user-images.githubusercontent.com/25606221/195612116-a86a6a97-695a-4c68-8462-17bc81c2ce3b.png)
 
