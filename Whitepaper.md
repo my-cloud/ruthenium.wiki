@@ -59,13 +59,13 @@ Each node checks the blockchain by checking all new [blocks](#block). A [block](
 1. Check that the [reward](#reward) recipient’s [Proof of Humanity](#proof-of-humanity) is valid for the last [block](#block).
 
 ## Proof of Humanity
-In Ruthenium, trust is neither based on Proof of Work nor on Proof of Stake. The protocol uses Proof of Humanity to ensure that a real human is running only one node.
+In Ruthenium, trust is not based on Proof of Work or Proof of Stake. Instead, the protocol uses Proof of Humanity to ensure that only one node is run by a real human.
 
-[Proof of Humanity][1] is a concept concretized by [Santiago Siri][2]. It ensures that one real human owns only one wallet address.
+[Proof of Humanity][1] was conceptualized by [Santiago Siri][2] and ensures that each real human owns only one wallet address.
 
 Using this principle:
-* Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address used by its validator node.
-* Ruthenium pays a basic [income](#income) to humans registered in the Proof of Humanity registry with the same Ethereum wallet address used by its wallet.
+* Ruthenium allows only one node per real human. Each validator must be registered in the Proof of Humanity registry with the same Ethereum wallet address that is used by their validator node.
+* Ruthenium pays a basic [income](#income) to humans registered in the Proof of Humanity registry with the same Ethereum wallet address used by their wallet.
 
 Among the trusted nodes, the one which have not been selected for the longest time is selected to [create](#validation) the next block.
 
