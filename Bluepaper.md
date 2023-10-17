@@ -167,9 +167,6 @@ $$
 g_l(x)=-l·e^{-(x·ln(2)/(k_2·h)+(-ln((l-y)/l))^{1/k_1})^{k_1}}+l
 $$
 
-## 5 Roadmap
-[![roadmap](https://github.com/my-cloud/ruthenium/assets/25606221/576bd944-a45d-44e1-96ae-65248ed1a2ce)](https://github.com/orgs/my-cloud/projects/2/views/6)
-
 [1]: https://app.proofofhumanity.id/ "Proof of Humanity website"
 [2]: https://www.linkedin.com/in/santisiri/ "Santiago Siri LinkedIn profile"
 [3]: https://monnaie-libre.fr/la-g1-june/ "La Ğ1 June website"
