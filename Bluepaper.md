@@ -126,46 +126,44 @@ Ruthenium introduces a unique income distribution model designed to promote fair
 * Being registered in [Proof of Humanity](#2.8-Proof-of-Humanity).
 * Having spent at least one [particle](#3-Currency).
 
-### 4.2. Capitalization Limit
-Similar to the natural decay of the [ruthenium][5] 106 $(^{106}Ru)$ [radioisotope][6], wallet amounts in Ruthenium also experience disintegration. The wallet amount is calculated based on a decay formula that considers elapsed time, and the initial wallet amount. This disintegration ensures that wallet values evolve over time, contributing to the project's economic model.
+### 4.2. Disintegration
+Similar to the natural decay of the [ruthenium][5] 106 $(^{106}Ru)$ [radioisotope][6], wallet amounts in Ruthenium also experience disintegration.
 
-Ruthenium implements a capitalization limit to discourage excessive speculation and promote the fair distribution of income. Beyond a wallet amount of 100,000 tokens, capitalization becomes unprofitable.
+The balance of a wallet which address is not registered in [Proof of Humanity](#2.8-Proof-of-Humanity) will simply decay.
 
-This design choice aligns with the project's vision of a cryptocurrency that prioritizes fair trade and income distribution over speculative investments.
+Concerning a wallet which address is registered in [Proof of Humanity](#2.8-Proof-of-Humanity), the behavior will be the following:
+* Above 
+
+
+The wallet balance is calculated based on a decay [formula](#4.3-Formula).
 
 ### 4.3 Formula
 
 ${x}$: the time in days  
 ${h}$: the $^{106}Ru$ half-life in days  
 ${N_0}$: the wallet initial balance  
-${l}$: the capitalization limit  
-${b}$: the base income after a period of h for x = 0
+${l}$: the balance limit  
+${i}$: the income after a period of h for x = 0
 
 Balance evolution formula for non-registered addresses:
 
-$$
-f(x)=N_0·e^{-x·ln(2)/h}
-$$
+$f(x)=N_0·e^{-x·ln(2)/h}$
 
-Balance evolution formula for registered addresses above capitalization limit:
+Balance evolution formula for registered addresses above the balance limit ($l$):
 
-$$
-g_l(x)=(N_0-l)·e^{-x·ln(2)/h}+l
-$$
+$g_L(x)=(N_0-l)·e^{-x·ln(2)/h}+l$
 
-Balance evolution formula for registered addresses below capitalization limit:
+Balance evolution formula for registered addresses below the balance limit ($l$):
 
-$$
-k_1=3-2ln(2b)/ln(l)
-$$
+$g_l(x)=-l·e^{-(x·ln(2)/(k_2·h)+(-ln((l-y)/l))^{1/k_1})^{k_1}}+l$
 
-$$
-k_2=ln(2)/(-ln(1-b/l))^{1/k_1}
-$$
+with:
+* $k_1=3-2ln(2i)/ln(l)$
+* $k_2=ln(2)/(-ln(1-i/l))^{1/k_1}$
 
-$$
-g_l(x)=-l·e^{-(x·ln(2)/(k_2·h)+(-ln((l-y)/l))^{1/k_1})^{k_1}}+l
-$$
+| Ruthenium wallet balance evolution over time | Ruthenium income evolution depending on initial balance |
+|---|---|
+|[![ruthenium-balance-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/e5d8b735-33b3-4e7d-8a24-b1ffaf235257)](https://www.desmos.com/calculator/bhgeco7jek)|[![ruthenium-income-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/85890c11-c101-4657-9226-8f0ca70145ec)](https://www.desmos.com/calculator/wrk2ypit4m)|
 
 [1]: https://app.proofofhumanity.id/ "Proof of Humanity website"
 [2]: https://www.linkedin.com/in/santisiri/ "Santiago Siri LinkedIn profile"
