@@ -33,7 +33,7 @@ The term "output" refers to a data package that stores an amount to be sent to a
 * The value.
 
 ## 2 Network Operation
-The noticeable particularities of Ruthenium's network are:
+The noticeable specificities of Ruthenium's network are:
 * The [blocks](#1.1-Block) are [created](#2.2-Validation) at fixed intervals of time.
 * The [consensus mechanism](#2.7-Consensus-Mechanism) is based on [Proof of Humanity](#2.8-Proof-of-Humanity).
 
