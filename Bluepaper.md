@@ -53,6 +53,7 @@ Each rejected [transaction](#1.2-Transaction) is removed from the transactions p
 Additionally, the following checks are done:
 1. Check that each registered [transaction](#1.2-Transaction) [output](#1.4-Output) address that is not in the [local registered addresses](#2.5-Registered-Addresses-Pool) is registered in [Proof of Humanity](#2.8-Proof-of-Humanity). The address will be included to the next [block](#1.1-Block) as added registered address if true.
 1. Check that each [local registered address](#2.5-Registered-Addresses-Pool) is registered in [Proof of Humanity](#2.8-Proof-of-Humanity). The address will be included to the next [block](#1.1-Block) as removed registered address if false.
+
 Then, all valid transactions are added to the next [block](#1.1-Block) with an additional [reward](#2.9-Reward) [transaction](#1.2-Transaction).
 
 ### 2.3 Verification
