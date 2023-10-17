@@ -1,10 +1,10 @@
 ## 1 Blockchain Structure
 Ruthenium's blockchain structure shares similarities with Bitcoin, as it serves as the underlying ledger for all transactions within the network.
 It does have some differences though. The main differences are:
-* The [block](#1.1-Block) data structure holds additional fields for added and removed registered addresses.
+* The [block](#1-1-Block) data structure holds additional fields for added and removed registered addresses.
 * The [output](#1.4-Output) data structure holds an additional field to know whether the address is registered in the [Proof of Humanity](#2.8-Proof-of-Humanity) registry or not.
 
-### 1.1 Block
+### 1. 1 Block
 The term "block" refers to a data package that stores [transactions](#1.2-Transaction). Each block contains:
 * The creation timestamp.
 * The previous block hash.
