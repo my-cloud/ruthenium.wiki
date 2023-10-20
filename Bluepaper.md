@@ -131,24 +131,21 @@ The [output data structure](#1-4-output) holds the initial value (*i.e.* the val
 The network will [accept](#2-3-4-output-checking) only one yielding [output](#1-4-output) by address.
 
 ### 3. 2. Formula
-${x}$: the time in days  
-${h}$: the $^{106}Ru$ half-life in days  
-${N_0}$: the wallet initial balance  
-${l}$: the balance limit  
-${i}$: the income after a period of h for x = 0
-
-#### 3. 2. 1. Balance evolution formula for non-yielding [output](#1-4-output):
-
-f(x)=N_0·e^{-x·ln(2)/h}$
-
-#### 3. 2. 2a. Balance evolution formula for yielding [output](#1-4-output) above the balance limit ($l$):
-
+* Balance evolution formula for non-yielding [output](#1-4-output):  
+$f(x)=N_0·e^{-x·ln(2)/h}$
+* Balance evolution formula for yielding [output](#1-4-output):
+  * above the balance limit ($l$):  
 $g_L(x)=(N_0-l)·e^{-x·ln(2)/h}+l$
-
-#### 3. 2. 2b. Balance evolution formula for yielding [output](#1-4-output) below the balance limit ($l$):
-
+  * below the balance limit ($l$):  
 $g_l(x)=-l·e^{-(x·ln(2)/(k_2·h)+(-ln((l-y)/l))^{1/k_1})^{k_1}}+l$
 
-with:
-* $k_1=3-2ln(2i)/ln(l)$
-* $k_2=ln(2)/(-ln(1-i/l))^{1/k_1}$
+Variables:  
+${x}$: the time in days  
+${N_0}$: the wallet initial balance  
+
+Constants:  
+${h}$: the $^{106}Ru$ half-life in days  
+${l}$: the balance limit  
+${i}$: the income after a period of $h$ for $x = 0$  
+$k_1=3-2ln(2i)/ln(l)$  
+$k_2=ln(2)/(-ln(1-i/l))^{1/k_1}$
