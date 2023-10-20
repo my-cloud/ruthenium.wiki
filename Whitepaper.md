@@ -50,7 +50,7 @@ The Ruthenium's main network is set to provide an income of 1,000 coins over a p
 [comment]: <> (TODO: why 1000? explain)
 
 ### 1. 4. Graphical Representation
-|[![ruthenium-balance-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/e5d8b735-33b3-4e7d-8a24-b1ffaf235257)](https://www.desmos.com/calculator/bhgeco7jek)|[![ruthenium-income-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/85890c11-c101-4657-9226-8f0ca70145ec)](https://www.desmos.com/calculator/wrk2ypit4m)|
+|[![ruthenium-balance-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/e81365c3-cbab-4288-966b-d77d785454a3)](https://www.desmos.com/calculator/fbgoghs0ph)|[![ruthenium-income-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/7c790450-33b0-4593-95da-6938acda369c)](https://www.desmos.com/calculator/xuhpmpe1yx)|
 |---|---|
 | <div style="text-align:center">***Figure 1** Ruthenium wallet balance evolution over time* | <div style="text-align:center">***Figure 2** Ruthenium income evolution depending on initial balance* |
 
