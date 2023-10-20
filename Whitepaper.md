@@ -55,7 +55,7 @@ The Ruthenium's main network is set to provide an income of 1,000 coins over a p
 | <div style="text-align:center">***Figure 1** Ruthenium wallet balance evolution over time* | <div style="text-align:center">***Figure 2** Ruthenium income evolution depending on initial balance* |
 
 ## 2. Proof of Humanity
-[Proof of Humanity][5] was conceptualized by [Santiago Siri][6]. It is a system combining social verification with video submission in order to create a Sybil-proof list of humans. It is meant to be used by individuals as a point-of-entry to a myriad of new use cases that require Sybil-resistance to be able to be deployed at scale and also to be plugged into a variety of existing and new applications in need for such identity systems.
+[Proof of Humanity][6] was conceptualized by [Santiago Siri][7]. It is a system combining social verification with video submission in order to create a Sybil-proof list of humans. It is meant to be used by individuals as a point-of-entry to a myriad of new use cases that require Sybil-resistance to be able to be deployed at scale and also to be plugged into a variety of existing and new applications in need for such identity systems.
 
 This ensures that each real human owns only one registered wallet address.
 
