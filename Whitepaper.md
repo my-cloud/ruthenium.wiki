@@ -39,7 +39,7 @@ As shown on the [graphical representation](#1-4-graphical-representation) **Figu
 * The balance of a wallet which address is not registered in [Proof of Humanity](#2-proof-of-humanity) will simply decay.
 * Concerning a wallet which address is registered in [Proof of Humanity](#2-proof-of-humanity), the behavior will be the following:
   * Above the balance limit, the wallet balance will decay to reach the balance limit.
-  * Below the balance limit, the wallet balance will grow to reach the balance limit, according to the [income distribution](#1-2-income-distribution) principle.
+  * Below the balance limit, the wallet balance will grow to reach the balance limit.
 
 The balance limit is set to 50,000 Rutheniums because, according to the [Global Wealth Report 2023][5], the [financial wealth per adult](./Sources#financial-wealth-per-adult) is about 50,000 USD.
 
