@@ -1,5 +1,5 @@
 ## High-Level View
-![roadmap](https://github.com/my-cloud/ruthenium/assets/25606221/2a94b56a-d655-4201-82db-c04a92c7be8b)
+[![roadmap](https://github.com/my-cloud/ruthenium/assets/25606221/2a94b56a-d655-4201-82db-c04a92c7be8b)](https://user-images.githubusercontent.com/25606221/276907864-2a94b56a-d655-4201-82db-c04a92c7be8b.png)
 
 
 ## Validator Node Golang Implementation
