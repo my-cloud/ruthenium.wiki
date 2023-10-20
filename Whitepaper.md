@@ -18,7 +18,7 @@ Ruthenium is founded on several core design principles that guide its developmen
 ## 1. Balance Evolution
 The main difference compared to most of cryptocurrencies is that the wallet balance is evolving over time. Some of them propose a basic income (like [Ğ1][1]), others have demurrage fees (like [Freicoin][2]). Ruthenium proposes an alternative combination of both income and demurrage fees.
 
-The following will describe the balance evolution philosophy whereas the balance evolution calculus is detailed in the [balance evolution](./Bluepaper#3-balance-evolution) section of the [bluepaper](./Bluepaper).
+The following will describe the balance evolution philosophy whereas the balance evolution calculus is detailed in the [balance evolution](./Bluepaper#4-balance-evolution) section of the [bluepaper](./Bluepaper).
 
 ### 1. 1. Coins Disintegration
 Similar to the natural decay of the [ruthenium][3] 106 $(^{106}Ru)$ [radioisotope][4], wallet amounts in Ruthenium also experience disintegration.
