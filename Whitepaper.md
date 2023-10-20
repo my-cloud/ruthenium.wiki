@@ -18,7 +18,7 @@ Ruthenium is founded on several core design principles that guide its developmen
 ## 1. Balance Evolution
 The main difference compared to most of cryptocurrencies is that the wallet balance is evolving over time. Some of them propose a basic income (like [Ğ1][1]), others have demurrage fees (like [Freicoin][2]). Ruthenium proposes an alternative combination of both income and demurrage fees.
 
-The following will describe the balance evolution philosophy whereas the balance evolution calculus is detailed in the [balance evolution](../Bluepaper#3-balance-evolution) section of the [bluepaper](../Bluepaper).
+The following will describe the balance evolution philosophy whereas the balance evolution calculus is detailed in the [balance evolution](Bluepaper#3-balance-evolution) section of the [bluepaper](Bluepaper).
 
 ### 1. 1. Coins Disintegration
 Similar to the natural decay of the [ruthenium][3] 106 $(^{106}Ru)$ [radioisotope][4], wallet amounts in Ruthenium also experience disintegration.
@@ -41,7 +41,7 @@ As shown on the [graphical representation](#1-4-graphical-representation) **Figu
   * Above the balance limit, the wallet balance will decay to reach the balance limit.
   * Below the balance limit, the wallet balance will grow to reach the balance limit, according to the [income distribution](#1-2-income-distribution) principle.
 
-The balance limit is set to 50,000 Rutheniums because, according to the [Global Wealth Report 2023][5], the [financial wealth per adult](../Sources#financial-wealth-per-adult) is about 50,000 USD.
+The balance limit is set to 50,000 Rutheniums because, according to the [Global Wealth Report 2023][5], the [financial wealth per adult](Sources#financial-wealth-per-adult) is about 50,000 USD.
 
 [comment]: <> (TODO: explain more in details the motivation to start with a 1Ruthenium/1USD parity)
 
@@ -65,7 +65,7 @@ The Ruthenium network includes its own built-in currency, called Ruthenium coin.
 Coins can be split into smaller units to facilitate smaller transactions. A particle is the smallest denomination of Ruthenium, equivalent to 100 millionth of a Ruthenium coin.
 
 ## 4. Security Measures
-Ruthenium is committed to maintaining a secure and resilient network. To achieve this, the following security measures have been implemented (see the [network operation](../Bluepaper#2-network-operation) section of the [bluepaper](../Bluepaper) for technical information).
+Ruthenium is committed to maintaining a secure and resilient network. To achieve this, the following security measures have been implemented (see the [network operation](Bluepaper#2-network-operation) section of the [bluepaper](Bluepaper) for technical information).
 
 ### 4.1. Validation and Verification
 Nodes within the Ruthenium network play a critical role in validating and verifying transactions. The validation process ensures that new transactions meet network criteria before being added to a new block, while verification checks the validity of new blocks.
@@ -85,7 +85,7 @@ Ruthenium is an evolving project with a commitment to continuous improvement. Fu
 * Security updates and measures to address emerging threats.
 * Integration with other blockchain ecosystems to expand utility and accessibility.
 
-Please look at the [roadmaps](../Roadmaps) for more details.
+Please look at the [roadmaps](Roadmaps) for more details.
 
 The Ruthenium community plays a crucial role in shaping the project's future. Collaboration and contributions from users, validators, and developers are encouraged to drive the network's evolution.
 
