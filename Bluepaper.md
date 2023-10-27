@@ -126,7 +126,7 @@ The reward [transaction](#1-2-transaction) does not contain any [input](#1-3-inp
 While the [balance evolution philosophy](./Whitepaper#1-balance-evolution) is described in the [whitepaper](./Whitepaper), this section focus on a technical and mathematical explanation of the mechanism.
 
 ### 3. 1. Principle
-The [output data structure](#1-4-output) holds the initial value (*i.e.* the value at its transaction creation time). The current value of an [output](#1-4-output) is calculated on demand according to different [formula](#3-2-formula) depending on if it is yielding.  
+The [output data structure](#1-4-output) holds the initial value (*i.e.* the value at its block creation time). The current value of an [output](#1-4-output) is calculated on demand according to different [formula](#3-2-formula) depending on if it is yielding.  
 
 The network will [accept](#2-3-4-output-checking) only one yielding [output](#1-4-output) by address.
 
