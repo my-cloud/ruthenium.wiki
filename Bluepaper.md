@@ -29,7 +29,7 @@ The term "input" refers to a data structure that stores a reference to an [outpu
 ### 1. 4. Output
 The term "output" refers to a data structure that stores an amount to be sent to a wallet address. Each output contains:
 * The address.
-* Whether this output is yielding or not (used for [balance evolution]](#3-balance-evolution) calculation).
+* Whether this output is yielding or not (used for [balance evolution](#3-balance-evolution) calculation).
 * The value.
 
 ## 2. Network Operation
