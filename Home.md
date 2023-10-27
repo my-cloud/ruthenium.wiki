@@ -1,16 +1,7 @@
 ***
-Ruthenium is a blockchain protocol motivating to not capitalize tokens.
+Ruthenium is a blockchain protocol for an anti-hoarding cryptocurrency.
 
-This wiki home page synthetize its main principles. For further details, please read the [whitepaper](/my-cloud/ruthenium/wiki/Whitepaper)
+While the [bluepaper](#Bluepaper) focuses on the technical intricacies of the Ruthenium blockchain, the project's overarching goals are explained in the [whitepaper](#Whitepaper). To use the Golang implementation of the Ruthenium blockchain protocol, please refer to its [README](https://github.com/my-cloud/ruthenium/blob/main/src/node/README.md) page. To know the project status, please have a look at the project [roadmaps](https://github.com/my-cloud/ruthenium/wiki/Roadmaps).
 ***
-# Token
-The associated token is called Ruthenium as well.
-Rutheniums can be split into smaller units to facilitate smaller transactions.  
-A particule is the smallest denomination of Ruthenium, equivalent to 100 millionth of a Ruthenium.
-# Validation
-Each validator must be registered in the [Proof of Humanity](../Whitepaper#proof-of-humanity) registry with the same Ethereum wallet address used by its validator node.  
-The validation occurs each minute. The validator node selected to validate a new block is the one which have not been selected for the longest time.
-# Disintegration
-To motivate people to not capitalize tokens and to prefer spending the tokens they earn, the amount of each wallet is constantly decreasing. The wallet amount is almost halved each year.
-# Incentivity
-To incentive people to use the blockchain, there is a way to get a kind of basic income. To get to this income, people simply need to be registered in the [Proof of Humanity](../Whitepaper#proof-of-humanity) registry with an Ethereum wallet address. Then, the income will start beeing earned after people have made a first expenditure with a wallet having the same address as the Ethereum wallet address with which tey are registered in the [Proof of Humanity](../Whitepaper#proof-of-humanity) registry. The income amount can be up to 0.0282 Ruthenium per minute, leading to 1,217 Rutheniums per month.  
+
+<img src="https://github.com/my-cloud/ruthenium/blob/main/doc/ruthenium-coin.png" alt="Ruthenium coin" width="20%" style="display: block; margin-left: 40%;"/>
