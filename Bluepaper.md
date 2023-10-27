@@ -2,15 +2,15 @@
 Ruthenium's blockchain structure shares similarities with Bitcoin, as it serves as the underlying ledger for all transactions within the network.
 It does have some differences though. The main differences are:
 * The [block](#1-1-block) data structure holds additional fields for added and removed registered addresses.
-* The [output](#1-4-output) data structure holds an additional field to know whether an income should be generated based on its value or not.
+* The [output](#1-4-output) data structure holds an additional field to know whether it is yielding or not.
 
 ### 1. 1. Block
 The term "block" refers to a data structure that stores [transactions](#1-2-transaction). Each block contains:
-* The creation timestamp.
 * The previous block hash.
-* The [transactions](#1-2-transaction).
 * The addresses newly added in the [Proof of Humanity](./Whitepaper#2-proof-of-humanity) registry.
 * The addresses newly removed from the [Proof of Humanity](./Whitepaper#2-proof-of-humanity) registry.
+* The creation timestamp.
+* The [transactions](#1-2-transaction).
 
 ### 1. 2. Transaction
 The term "transaction" refers to a data structure that stores inputs and outputs. Each transaction contains:
@@ -29,7 +29,7 @@ The term "input" refers to a data structure that stores a reference to an [outpu
 ### 1. 4. Output
 The term "output" refers to a data structure that stores an amount to be sent to a wallet address. Each output contains:
 * The address.
-* Whether the address is registered in the [Proof of Humanity](./Whitepaper#2-proof-of-humanity) registry or not.
+* Whether this output is yielding or not (used for [balance evolution]](#3-balance-evolution) calculation).
 * The value.
 
 ## 2. Network Operation
