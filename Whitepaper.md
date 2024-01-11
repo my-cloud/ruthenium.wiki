@@ -52,7 +52,7 @@ The Ruthenium's main network is set to provide an income of 1,000 coins over a p
 ### 1. 4. Graphical Representation
 |[![ruthenium-balance-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/e81365c3-cbab-4288-966b-d77d785454a3)](https://www.desmos.com/calculator/fbgoghs0ph)|[![ruthenium-income-evolution](https://github.com/my-cloud/ruthenium/assets/25606221/7c790450-33b0-4593-95da-6938acda369c)](https://www.desmos.com/calculator/xuhpmpe1yx)|
 |---|---|
-| <div style="text-align:center">***Figure 1** Ruthenium wallet balance evolution over time* | <div style="text-align:center">***Figure 2** Ruthenium income evolution depending on initial balance* |
+| <div style="text-align:center">***Figure 1** Ruthenium wallet balance evolution over time* | <div style="text-align:center">***Figure 2** Ruthenium yearly income depending on initial balance* |
 
 ## 2. Proof of Humanity
 [Proof of Humanity][6] was conceptualized by [Santiago Siri][7]. It is a system combining social verification with video submission in order to create a Sybil-proof list of humans. It is meant to be used by individuals as a point-of-entry to a myriad of new use cases that require Sybil-resistance to be able to be deployed at scale and also to be plugged into a variety of existing and new applications in need for such identity systems.
